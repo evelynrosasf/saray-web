@@ -1,20 +1,18 @@
 # saray-web
 
-Static demo of the website for pastry chef Saray Ruiz and her Norte turrones. It was exported from the design mockups so the client can review it in a browser.
+Sitio informativo de la pastelera Saray Ruiz: Home, Sobre mí y Contacto. Es una exportación estática de los diseños, lista para GitHub Pages.
 
-- **Pages:** Home (`index.html`), Sobre mí, Turrones, Contacto, and a product page for each of the 8 Norte products.
-- **Demo only:** the cart, the "Añadir al carrito" button and the newsletter form are placeholders and don't do anything. Texts marked "PROVISIONAL" still need to be confirmed with Saray.
-- **Layout:** the design is desktop-only (1440 px wide). On phones it shows as a scaled-down version of the desktop page.
-- **Future:** the final site will be built in Shopify.
+- **Colaboración:** este año los turrones se hacen con Dzurt Jaipur, así que todos los enlaces de compra llevan a [dzurtjaipur.es](https://dzurtjaipur.es). No hay tienda en esta versión.
+- **Contacto:** sarayruizrodriguez@gmail.com · [Instagram](https://www.instagram.com/sarayruizrodriguez/)
+- **Diseño:** pensado para escritorio (1440 px). En móvil se ve como versión reducida de la página de escritorio.
+- **Versión con tienda:** la web completa (Turrones, 8 fichas de producto y carrito de demostración) se conserva en la rama `version-con-tienda`, para enlazarla más adelante a Shopify.
 
-## How it works
+## Cómo verlo en local
 
-The pages are plain HTML. `dc-lite.js` is a small script that fills in the product data, the Turrones filters and the quantity buttons. Nothing needs to be built: GitHub Pages serves the files exactly as they are in the repo.
-
-To view it locally:
+Son páginas HTML simples, sin build:
 
 ```
 python3 -m http.server
 ```
 
-Then open http://localhost:8000.
+Luego abre http://localhost:8000.
